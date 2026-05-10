@@ -1,0 +1,8 @@
+E:\EducationTrash\KSISLABs\LR5\LR5\bin\Debug\LR5.exe.config
+E:\EducationTrash\KSISLABs\LR5\LR5\bin\Debug\LR5.exe
+E:\EducationTrash\KSISLABs\LR5\LR5\bin\Debug\LR5.pdb
+E:\EducationTrash\KSISLABs\LR5\LR5\obj\Debug\LR5.csproj.AssemblyReference.cache
+E:\EducationTrash\KSISLABs\LR5\LR5\obj\Debug\LR5.csproj.CoreCompileInputs.cache
+E:\EducationTrash\KSISLABs\LR5\LR5\obj\Debug\LR5.exe
+E:\EducationTrash\KSISLABs\LR5\LR5\obj\Debug\LR5.pdb
+E:\EducationTrash\KSISLABs\LR5\LR5\obj\Debug\LR5.exe.config
